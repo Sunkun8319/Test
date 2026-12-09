@@ -8,6 +8,7 @@ public class TestControll {
 
 	@RequestMapping("/hello")
 	public String helloWorld() {
+		System.out.print("===================");
 		return "Hello World!";
 	}
 }
